@@ -152,6 +152,3 @@ PER_ALARM_BUTTONS = [
     ("delete", "Delete", "mdi:delete"),
 ]
 
-# Text entity definitions: (key, name_suffix, icon)
-# (currently empty — update_alarm removed)
-TEXT_ENTITIES: list = []
