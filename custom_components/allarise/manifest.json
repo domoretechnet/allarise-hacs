@@ -1,12 +1,17 @@
 {
   "domain": "allarise",
   "name": "Allarise Alarm",
-  "codeowners": ["@allarise"],
+  "codeowners": [
+    "@allarise"
+  ],
   "config_flow": true,
-  "dependencies": ["mqtt", "media_source"],
-  "documentation": "https://allarise.app/docs/hass-api",
+  "dependencies": [
+    "mqtt",
+    "media_source"
+  ],
+  "documentation": "https://allarise.app/home-assistant.html",
   "integration_type": "device",
   "iot_class": "local_push",
   "requirements": [],
-  "version": "2.38"
+  "version": "3.4.1"
 }

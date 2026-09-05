@@ -208,6 +208,15 @@ class AllariseAlertVibrateSwitch(CoordinatorEntity[AllariseCoordinator], SwitchE
         self.async_write_ha_state()
 
 
+# NOTE: App Persistence used to be a switch here. It was removed because it
+# duplicated `select.<device>_app_persistence_mode` (whose "on"/"off" options
+# publish the exact same `command/app_persistence` payloads) while offering no
+# extra control. Persistence is now surfaced read-only as
+# `sensor.<device>_app_persistence` (status) and controlled by that select.
+# On upgrade the old `switch.<device>_app_persistence` entity becomes an
+# orphaned/restored entity in Home Assistant and can be deleted from the UI.
+
+
 class AllariseAlertLoopMediaSwitch(CoordinatorEntity[AllariseCoordinator], SwitchEntity):
     """Switch to toggle media looping for HA alert alarms."""
 
